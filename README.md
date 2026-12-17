@@ -136,3 +136,5 @@ python -m churn_baselines.report
 Отчёт: `results/gender_v1/report.html`, таблицы: `results/gender_v1/summary.csv`, сохранённые веса: `results/gender_v1/models/`, notebook с графиками: `notebooks/gender_v1_results.ipynb`. На validation сравниваются контрольные модели коллеги, статистические модели, бустинг, персональная GRU и GRU с контекстом остальных активных клиентов. Это не финальная оценка на test.
 
 Опубликованные результаты validation: [отчёт с графиками](docs/validation/REPORT.md), [HTML](docs/validation/report.html), [notebook](notebooks/gender_v1_results.ipynb). Сообщение для агента коллеги: [docs/agent_handoff.md](docs/agent_handoff.md). Данные, персональные прогнозы и веса остаются локальными; в Git включены только код и агрегированные результаты.
+
+Материал для подготовки презентации: [постановка, данные, метрики и методы — HTML](docs/presentation_brief.html) · [Markdown](docs/presentation_brief.md).
