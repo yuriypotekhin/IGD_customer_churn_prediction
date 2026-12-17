@@ -1,0 +1,52 @@
+[
+  {
+    "first": "gru_nb",
+    "second": "colleague_zinb",
+    "metric": "AP",
+    "difference": "-0.0016362987641559412",
+    "lower_95": "-0.004380735623950921",
+    "upper_95": "0.0011985726403972267",
+    "replicates": "500",
+    "seed": "42"
+  },
+  {
+    "first": "gru_nb",
+    "second": "colleague_zinb",
+    "metric": "NLL_count",
+    "difference": "0.0052608509272671355",
+    "lower_95": "0.0023207028562889954",
+    "upper_95": "0.008630449703120272",
+    "replicates": "500",
+    "seed": "42"
+  },
+  {
+    "first": "gru_shared_nb",
+    "second": "gru_nb",
+    "metric": "AP",
+    "difference": "-0.002401152865440237",
+    "lower_95": "-0.004104186599999842",
+    "upper_95": "-0.0006217395723404637",
+    "replicates": "500",
+    "seed": "42"
+  },
+  {
+    "first": "gru_shared_nb",
+    "second": "gru_nb",
+    "metric": "NLL_count",
+    "difference": "0.001906285117528661",
+    "lower_95": "0.00020956082941371584",
+    "upper_95": "0.003418830510048153",
+    "replicates": "500",
+    "seed": "42"
+  },
+  {
+    "first": "direct_churn",
+    "second": "colleague_bce",
+    "metric": "AP",
+    "difference": "-0.0026714985945761605",
+    "lower_95": "-0.007561676287497998",
+    "upper_95": "0.0027671908700134386",
+    "replicates": "500",
+    "seed": "42"
+  }
+]

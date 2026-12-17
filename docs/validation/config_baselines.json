@@ -1,0 +1,25 @@
+{
+  "stage": "baselines",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "epochs": 20,
+  "selection": "validation count NLL for GRU checkpoint; fixed defaults otherwise",
+  "split": "val",
+  "test_evaluated": false,
+  "python": "3.12.14",
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "2.3.3",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "torch": "2.5.1"
+  },
+  "git_head": "e3083fbd4f7fc22305ab3828c815564f850617db",
+  "inputs": "90 daily counts; shared GRU additionally uses contemporaneous leave-self-out eligible cohort mean and 7-day phase",
+  "context_note": "Constructed from complete Gender v1 snapshots; no target counts used",
+  "train_samples": 83567,
+  "validation_samples": 25344
+}

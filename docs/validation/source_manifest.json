@@ -1,0 +1,21 @@
+{
+  "src/churn_baselines/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/churn_baselines/data/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/churn_baselines/data/panel.py": "cf0ab1307e71a7831e7fb6161bf4d741e37a46bf5c9dae778b50d908e2840f8d",
+  "src/churn_baselines/data/prepared.py": "65cfd154c960f59209655196cc83983585df1aeea8222ac2d41c6bc651cdbc29",
+  "src/churn_baselines/data/synthetic.py": "1b9f3f50ecb025c532de1b846ba80c45865e693f8b67ad83410ff8336ba595cf",
+  "src/churn_baselines/evaluation.py": "0f24b9a345d725ab8befd59cb3a11313db3ed099a7f3bc229b38217d8c7d4754",
+  "src/churn_baselines/experiment.py": "095e573d64494b4d86b8183625c0ff8fc46b4a2017ad88c7b2d839e1243b2182",
+  "src/churn_baselines/models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/churn_baselines/models/distributions.py": "6075f02ef588b3ab93733bfa39f9704852c68c100fb03f639999dbba66c935fc",
+  "src/churn_baselines/models/neural.py": "4cf395f1010552020ad96349be0dd4bca176b96fd71c30362d642d91d6241361",
+  "src/churn_baselines/models/statistical.py": "eb89cad6878ec85b3ad29efd6169cee9b52caf9f42e8e89eff49010bf13b858b",
+  "src/churn_baselines/models/tabular.py": "afb5c3746b5f2fb58fe7444467ccea4b042f74b44bb681fbe5acad1ee1cd1353",
+  "src/churn_baselines/report.py": "3380e8b1a4c4c3f80e185eca4e8eced4032b5eb88327a445e2b4fd3170f820d3",
+  "src/churn_baselines/run.py": "65b1180dc1f445904a6cb677f1d5de9ebafec6fdde440423d29d0ba69eff4a1f",
+  "baseline.py": "eb419ecc1fffb42215bcaa6111a81a3ff2fea8f96bc3dd71d0512809f0ac03d0",
+  "benchmark.py": "b64d3fd2d68f16c16942727b1e40acdeaf7a675750f6c76d043b62511bc0ac87",
+  "evaluate.py": "820721d5027cdc70bb2eb52f749810194b55d1f19f71cc2db0f435fca8e135d8",
+  "pyproject.toml": "62552e0848a3ad3ce2f02e86cacd52afa32f7b0f8b6be58ea26dfb8331f7b787",
+  "requirements.txt": "be1cf0028c1329ef6c34b6704daaa25f8baaeee2c762370137e87dbde3ae7f8f"
+}
